@@ -1,0 +1,38 @@
+/* ==========================================================================
+   1. INITIALIZE TAILWIND V4 COMPILER
+   ========================================================================== */
+@import "tailwindcss";
+
+/* ==========================================================================
+   2. CORE RESPONSIVE PAGE ARCHITECTURE
+   ========================================================================== */
+html {
+  scroll-behavior: smooth;
+  scroll-padding-top: 100px;
+}
+
+body, 
+#root {
+  margin: 0 !important;
+  padding: 0 !important;
+  
+  /* FIXES THE SQUISHED LOOK: 
+     Removes the hardcoded 1126px desktop width constraint, allowing 
+     the canvas to scale fluidly from tiny mobile viewports to huge monitors.
+  */
+  width: 100% !important;
+  max-width: 100% !important;
+  overflow-x: hidden;
+  
+  background-color: #020710;
+  color: #ffffff;
+  font-family: system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif;
+  text-rendering: optimizeLegibility;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+}
+
+/* Ensure intuitive sizing metrics globally across all nested child nodes */
+* {
+  box-sizing: border-box;
+}
